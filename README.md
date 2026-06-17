@@ -1,1 +1,1 @@
-# Quantum-Random-Walks
+# Quantum Random Walks
